@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quote Generator</title>
+</head>
+<body>
+
+<h2>Click the button to see a quote</h2>
+
+<button id="btn">Click me</button>
+
+<p id="text">Quote will show here</p>
+
+<script>
+
+//  quotes from 50 most famous quotes 
+let quotes = [
+  "I'm not here to be perfect, I'm here to be real. - Lady Gaga",
+  "I'm not interested in money. I just want to be wonderful. - Marilyn Monroe",
+  "Success is not final, failure is not fatal. - Winston Churchill",
+  "If you can dream it, you can do it. - Walt Disney",
+  "We may face defeats but we must not be defeated. - Maya Angelou",
+  "Trust people and they will be true to you. - Ernest Hemingway",
+  "The only limit is your doubt. - Franklin D. Roosevelt",
+  "Be a leader by inspiring others. - John Quincy Adams",
+  "Ask a busy person if you want something done. - Laura Ingalls Wilder",
+  "Winning feels better when people doubt you. - Hank Aaron"
+];
+
+let btn = document.getElementById("btn");
+let text = document.getElementById("text");
+
+
+btn.onclick = function() {
+
+
+    let i = Math.floor(Math.random() * quotes.length);
+
+    // shows quote
+    text.innerHTML = quotes[i];
+};
+
+</script>
+
+</body>
+</html>
